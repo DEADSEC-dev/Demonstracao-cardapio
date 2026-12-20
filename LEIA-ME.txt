@@ -1,0 +1,17 @@
+CARDAPIO 3D - BRASA & MAR (demonstracao NERO @_n3ro)
+
+POR QUE O AR NAO FUNCIONAVA
+Os modelos 3D estavam embutidos dentro do HTML (data:). O AR Quick Look (iPhone)
+e o Scene Viewer (Android) NAO leem esse formato: precisam de um arquivo .usdz/.glb
+numa URL https de verdade. Por isso o Safari abria e fechava.
+
+COMO PUBLICAR (suba a PASTA INTEIRA, mantendo index.html + models/)
+- GitHub Pages: crie um repositorio, envie todos os arquivos (inclusive .nojekyll),
+  Settings > Pages > Deploy from branch > main /root.
+- Netlify Drop (app.netlify.com/drop): arraste a pasta. O arquivo _headers ja ajusta os MIME types.
+- Cloudflare Pages: arraste a pasta.
+NAO use muse.ai (hospedagem de video) para este arquivo.
+
+TESTE
+- iPhone: abra a URL no SAFARI (nao dentro do Instagram/WhatsApp), toque no prato > "Ver na minha mesa".
+- Android: abra no CHROME.
